@@ -6,6 +6,7 @@ Use iframe tag.
 # Example
 
 * contents.html
+~~~
     <!DOCTYPE html>
     <html lang="ja">
     <head>
@@ -16,8 +17,10 @@ Use iframe tag.
     <p>アン（日本語）パン（ポルトガル語）マン（英語）</p>
     </body>
     </html>
+~~~
 
 * iframe.html
+~~~
     <!DOCTYPE html>
     <html lang="ja">
     <head>
@@ -28,3 +31,4 @@ Use iframe tag.
     <iframe src="contents.html">
     </body>
     </html>
+~~~
