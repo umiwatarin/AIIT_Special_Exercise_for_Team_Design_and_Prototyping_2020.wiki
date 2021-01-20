@@ -32,3 +32,7 @@ Use iframe tag.
 </body>
 </html>
 ~~~
+
+## Nani!?
+
+GitHub accepts iframes from outside (depending on the security of the acceptor), but seems to reject Pages iframes, so it's not clear if you can display Pages in an iframe on an external site.
